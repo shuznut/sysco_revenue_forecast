@@ -1,0 +1,11 @@
+import json
+
+metrics = {
+    "model": "XGBoost",
+    "MAPE": 9.02,
+    "RMSE": 35328,
+    "MAE": 13082
+}
+
+with open("../outputs/model_metrics.json","w") as f:
+    json.dump(metrics,f)

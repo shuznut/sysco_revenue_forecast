@@ -1,0 +1,15 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+jupyter
+statsmodels
+pyyaml
+openpyxl
+holidays
+pyarrow
+lightgbm
+catboost
+meteostat
